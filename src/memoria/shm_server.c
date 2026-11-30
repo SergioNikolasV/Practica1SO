@@ -3,7 +3,7 @@
 #include "shm_comun.h"
 #include "../comun/search.h"
 
-#include <errno.h>
+#include <errno.h> 
 #include <semaphore.h>
 #include <signal.h>
 #include <stdio.h>
